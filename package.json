@@ -22,6 +22,12 @@
 	"bugs": {
 		"url": "https://github.com/yy0931/go-to-next-error/issues"
 	},
+	"activationEvents": [
+		"onCommand:go-to-next-error.nextInFiles.error",
+		"onCommand:go-to-next-error.prevInFiles.error",
+		"onCommand:go-to-next-error.next.error",
+		"onCommand:go-to-next-error.prev.error"
+	],
 	"keywords": [
 		"error",
 		"warning",
