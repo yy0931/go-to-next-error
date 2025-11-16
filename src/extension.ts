@@ -113,8 +113,6 @@ export const activate = (context: vscode.ExtensionContext) => {
                     await new Promise((resolve) => setTimeout(resolve, 150))
                 }
             }
-
-            await vscode.commands.executeCommand("editor.action.showHover")
         }
         return true
     }
