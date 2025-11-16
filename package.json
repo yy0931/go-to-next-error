@@ -22,16 +22,6 @@
 	"bugs": {
 		"url": "https://github.com/yy0931/go-to-next-error/issues"
 	},
-	"activationEvents": [
-		"onCommand:go-to-next-error.nextInFiles.error",
-		"onCommand:go-to-next-error.prevInFiles.error",
-		"onCommand:go-to-next-error.next.error",
-		"onCommand:go-to-next-error.prev.error",
-		"onCommand:go-to-next-error.nextInFiles.warning",
-		"onCommand:go-to-next-error.prevInFiles.warning",
-		"onCommand:go-to-next-error.next.warning",
-		"onCommand:go-to-next-error.prev.warning"
-	],
 	"keywords": [
 		"error",
 		"warning",
@@ -57,22 +47,6 @@
 			{
 				"command": "go-to-next-error.prevInFiles.error",
 				"title": "Go to Previous Problem in Files (Error)"
-			},
-			{
-				"command": "go-to-next-error.next.warning",
-				"title": "Go to Next Problem (Error, Warning)"
-			},
-			{
-				"command": "go-to-next-error.prev.warning",
-				"title": "Go to Previous Problem (Error, Warning)"
-			},
-			{
-				"command": "go-to-next-error.nextInFiles.warning",
-				"title": "Go to Next Problem in Files (Error, Warning)"
-			},
-			{
-				"command": "go-to-next-error.prevInFiles.warning",
-				"title": "Go to Previous Problem in Files (Error, Warning)"
 			}
 		],
         "configuration": {

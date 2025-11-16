@@ -189,14 +189,6 @@ export const activate = (context: vscode.ExtensionContext) => {
         // Go to Next/Previous Problem in Files (Error)
         vscode.commands.registerCommand("go-to-next-error.nextInFiles.error", () => gotoNextMarkerInFiles([vscode.DiagnosticSeverity.Error], "next")),
         vscode.commands.registerCommand("go-to-next-error.prevInFiles.error", () => gotoNextMarkerInFiles([vscode.DiagnosticSeverity.Error], "prev")),
-
-        // Go to Next/Previous Problem (Error, Warning)
-        vscode.commands.registerCommand("go-to-next-error.next.warning", () => gotoMarkerInFile([vscode.DiagnosticSeverity.Error, vscode.DiagnosticSeverity.Warning], "next")),
-        vscode.commands.registerCommand("go-to-next-error.prev.warning", () => gotoMarkerInFile([vscode.DiagnosticSeverity.Error, vscode.DiagnosticSeverity.Warning], "prev")),
-
-        // Go to Next/Previous Problem in Files (Error, Warning)
-        vscode.commands.registerCommand("go-to-next-error.nextInFiles.warning", () => gotoNextMarkerInFiles([vscode.DiagnosticSeverity.Error, vscode.DiagnosticSeverity.Warning], "next")),
-        vscode.commands.registerCommand("go-to-next-error.prevInFiles.warning", () => gotoNextMarkerInFiles([vscode.DiagnosticSeverity.Error, vscode.DiagnosticSeverity.Warning], "prev")),
     )
 }
 
